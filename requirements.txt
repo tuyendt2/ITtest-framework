@@ -1,0 +1,2 @@
+openpyxl>=3.1
+psutil>=5.9   # optional: port checks fall back to /proc on Linux
